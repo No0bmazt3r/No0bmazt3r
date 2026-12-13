@@ -10,7 +10,7 @@ on:
 permissions:
   contents: write
 
-concurrency: koi
+concurrency: profile-commit
 
 jobs:
   koi:

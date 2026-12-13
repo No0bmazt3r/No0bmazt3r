@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .tile { fill: #fdfbf7; stroke: rgb(31 27 22 / 0.16) } .sq { fill: #1f1b16 } .dot { fill: #2450c8 }
+    @media (prefers-color-scheme: dark) { .tile { fill: #1c1a18; stroke: rgb(239 233 222 / 0.16) } .sq { fill: #efe9de } .dot { fill: #3d68e0 } }
+  </style>
+  <rect class="tile" x="0.5" y="0.5" width="63" height="63" rx="13.5"/>
+  <g class="sq">
+    <rect x="8" y="8" width="14" height="14" rx="3"/>
+    <rect x="25" y="8" width="14" height="14" rx="3"/>
+    <rect x="42" y="8" width="14" height="14" rx="3"/>
+    <rect x="8" y="25" width="14" height="14" rx="3"/>
+    <rect x="25" y="25" width="14" height="14" rx="3"/>
+    <rect x="42" y="25" width="14" height="14" rx="3"/>
+    <rect x="8" y="42" width="14" height="14" rx="3"/>
+    <rect x="25" y="42" width="14" height="14" rx="3"/>
+    <rect x="42" y="42" width="14" height="14" rx="3"/>
+  </g>
+  <g class="dot" fill-opacity="0.92">
+    <circle cx="15" cy="49" r="8.5"/>
+    <circle cx="32" cy="32" r="8.5"/>
+    <circle cx="49" cy="15" r="8.5"/>
+  </g>
+</svg>

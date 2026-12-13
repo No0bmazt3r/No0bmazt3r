@@ -1,34 +1,37 @@
 <div align="center">
-
-<img src="koi/koi.gif" width="180" alt="My koi, redrawn every night from my GitHub activity" />
-
-# Sharvin Kanesan
-
-**AI engineer · agentic systems, RAG and evaluation · full-stack and AWS**
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/No0bmazt3r/No0bmazt3r/main/assets/banner_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/No0bmazt3r/No0bmazt3r/main/assets/banner_light.svg">
+    <img src="https://raw.githubusercontent.com/No0bmazt3r/No0bmazt3r/main/assets/banner_dark.svg" alt="Sharvin Kanesan, AI engineer: agentic systems, RAG and evaluation" width="850">
+  </picture>
 
 <img src="https://img.shields.io/badge/🏆_Champion_+_People's_Choice-UTP_CodeFest_'26-F5B301?style=for-the-badge" alt="Champion and People's Choice, UTP CodeFest '26" />
 <img src="https://img.shields.io/badge/🌍_Grand_Finalist-HackAstone_2026_Amsterdam-1E3A5F?style=for-the-badge" alt="Grand Finalist, HackAstone 2026, Amsterdam" />
+
+</div>
+
+<img src="assets/avatar.png" width="150" align="left" alt="Pixel-art portrait of Sharvin" />
+
+**Hi, I'm Sharvin.** I build AI systems that show their work: every number traced to its source, every answer you can check.
+
+I like the unglamorous parts of AI: evaluation, grounding and guardrails. I also ship the full stack and the AWS it runs on.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sharvin--kanesan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sharvin-kanesan/)
 [![Email](https://img.shields.io/badge/Email-sharvinkanesan6%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:sharvinkanesan6@gmail.com)
 ![Open to work](https://img.shields.io/badge/Open_to_work-from_15_Dec_2026-2EA043?style=flat)
 
-</div>
-
-I build AI systems that show their work: every number traced to its source, every answer you can check. Computer Science, Universiti Teknologi PETRONAS.
+<br clear="left"/>
 
 ## Featured work
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<img src="assets/logos/daedalus.svg" width="56" align="left" alt="Daedalus logo" />
+<img src="assets/logos/daedalus.svg" width="72" alt="Daedalus logo" />
 
 ### [Daedalus](https://github.com/No0bmazt3r/Daedalus)
 <sub>Final Year Project · Aug–Nov 2026</sub>
-
-<br clear="left"/>
 
 A fully local AI assistant over a CO₂ reactor's live sensor data. It uses 33 deterministic tools plus vector RAG and agentic GraphRAG, and refuses control requests before any model sees them. **Evaluated on 441 answers per round** with significance tests and an expert panel.
 
@@ -38,14 +41,12 @@ A fully local AI assistant over a CO₂ reactor's live sensor data. It uses 33 d
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<img src="assets/logos/coinvoy.png" width="56" align="left" alt="Coinvoy logo" />
+<img src="assets/logos/coinvoy.png" width="72" alt="Coinvoy logo" />
 
 ### [Coinvoy](https://github.com/No0bmazt3r/Coinvoy)
 <sub>🏆 Champion + People's Choice, UTP CodeFest '26 · [live demo](https://coinvoy-murex.vercel.app)</sub>
-
-<br clear="left"/>
 
 Payroll for Malaysian gig riders that turns uneven income into a steady weekly salary. It has a **Monte Carlo salary engine** (1,000 simulated futures), verifiable payslip PDFs, and an AI advisor that may only quote the engine's numbers.
 
@@ -57,14 +58,12 @@ Payroll for Malaysian gig riders that turns uneven income into a steady weekly s
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<img src="assets/logos/lyceum.svg" width="56" align="left" alt="Lyceum logo" />
+<img src="assets/logos/lyceum.svg" width="72" alt="Lyceum logo" />
 
 ### Lyceum
 <sub>🌍 Grand Finalist, HackAstone 2026, Amsterdam · private team repo</sub>
-
-<br clear="left"/>
 
 Agentic tool that turns live job postings into curriculum decisions for lecturers. I was the **main contributor (50 of 60 commits)** and built the self-hosted search layer, job-board watching and CI/CD.
 
@@ -74,14 +73,12 @@ Agentic tool that turns live job postings into curriculum decisions for lecturer
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<img src="assets/logos/porus.png" width="56" align="left" alt="PorusAI logo" />
+<img src="assets/logos/porus.png" width="72" alt="PorusAI logo" />
 
 ### [PorusAI](https://github.com/No0bmazt3r/Porus)
 <sub>Course project · [live demo](https://post-terus-porus.vercel.app)</sub>
-
-<br clear="left"/>
 
 AI social media scheduler for SMEs. It has **multi-model content generation with fallback**, Instagram analytics, and a secure media pipeline.
 
@@ -90,6 +87,30 @@ AI social media scheduler for SMEs. It has **multi-model content generation with
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
+</td>
+</tr>
+</table>
+
+### Built for real users: UTP O'Week 2026
+
+As Head of Programme for 700+ new students, I built and ran these three apps during the event myself.
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<img src="assets/logos/qr-groups.svg" width="44" alt="QR Group Assigner icon" /><br/>
+<b><a href="https://github.com/No0bmazt3r/qr-group-assigner">QR Group Assigner</a></b><br/>
+<sub>Scan a QR code and join an even group. <b>250+ students</b>, with one Postgres transaction per join.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="assets/logos/bingo.svg" width="44" alt="Human Bingo icon" /><br/>
+<b><a href="https://github.com/No0bmazt3r/Bingo">Human Bingo</a></b><br/>
+<sub>Photo bingo with a live leaderboard. <b>~50 players, ~1,250 photos</b>.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<img src="assets/logos/scoresheet.svg" width="44" alt="O-Week Scoresheet icon" /><br/>
+<b><a href="https://github.com/No0bmazt3r/O-Week-Score-Tracker">O-Week Scoresheet</a></b><br/>
+<sub>Judges score games on their phones. <b>20 judges</b>, live overall leaderboard.</sub>
 </td>
 </tr>
 </table>
@@ -110,4 +131,11 @@ AI social media scheduler for SMEs. It has **multi-model content generation with
 
 **AI:** LLM agents and tool use · RAG and GraphRAG · LLM evaluation (judges, human panels, significance tests) · Ollama and local models · MCP · n8n
 
-<div align="center"><sub>The koi grows with every commit. 🐟</sub></div>
+## Activity
+
+<div align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="620" alt="My GitHub contributions as a 3D city" />
+  <img src="koi/koi.gif" width="200" alt="My koi, redrawn every night from my GitHub activity" />
+  <br/>
+  <sub>Left: a year of commits in 3D. Right: my koi, which grows a little with every commit.</sub>
+</div>
