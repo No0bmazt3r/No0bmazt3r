@@ -28,6 +28,7 @@ I like the unglamorous parts of AI: evaluation, grounding and guardrails. I also
 <tr>
 <td width="50%" valign="top" align="center">
 
+<br/>
 <img src="assets/logos/daedalus.svg" width="72" alt="Daedalus logo" />
 
 ### [Daedalus](https://github.com/No0bmazt3r/Daedalus)
@@ -43,6 +44,7 @@ A fully local AI assistant over a CO₂ reactor's live sensor data. It uses 33 d
 </td>
 <td width="50%" valign="top" align="center">
 
+<br/>
 <img src="assets/logos/coinvoy.png" width="72" alt="Coinvoy logo" />
 
 ### [Coinvoy](https://github.com/No0bmazt3r/Coinvoy)
@@ -60,6 +62,7 @@ Payroll for Malaysian gig riders that turns uneven income into a steady weekly s
 <tr>
 <td width="50%" valign="top" align="center">
 
+<br/>
 <img src="assets/logos/lyceum.svg" width="72" alt="Lyceum logo" />
 
 ### Lyceum
@@ -75,6 +78,7 @@ Agentic tool that turns live job postings into curriculum decisions for lecturer
 </td>
 <td width="50%" valign="top" align="center">
 
+<br/>
 <img src="assets/logos/porus.png" width="72" alt="PorusAI logo" />
 
 ### [PorusAI](https://github.com/No0bmazt3r/Porus)
@@ -117,16 +121,22 @@ As Head of Programme for 700+ new students, I built and ran these three apps dur
 
 ## Experience
 
-<img src="https://img.shields.io/badge/MoneyMatch-licensed_fintech-0B5FFF?style=flat-square" alt="MoneyMatch" /> **Software Engineer Intern → Freelance AI Automation Developer** · 2025–2026
+**MoneyMatch** (licensed fintech) · Software Engineer Intern, then Freelance AI Automation Developer · 2025–2026
 
-- Shipped **55 production tasks**, the most in the intern cohort
-- n8n OCR pipeline that **cut manual rate entry by 75%**
+- Shipped **55 production tasks (112 story points)**, the most in the intern cohort
+- Built partner payout integrations in **Laravel** with REST and SOAP APIs, and onboarded incoming interns
+- n8n OCR pipeline that **cut manual rate entry by 75%**, plus an automated competitor-rate scraper
 - Multilingual WhatsApp AI support bot with a human-in-the-loop review loop
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 ## Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,react,nodejs,fastapi,laravel,postgres,redis,docker,aws,terraform,githubactions,linux&theme=dark&perline=13" alt="Python, TypeScript, React, Node.js, FastAPI, Laravel, PostgreSQL, Redis, Docker, AWS, Terraform, GitHub Actions, Linux" />
+  <img src="https://skillicons.dev/icons?i=py,ts,php,react,nodejs,fastapi,laravel,postgres,mysql,redis,docker,aws,terraform,githubactions,linux&theme=dark&perline=15" alt="Python, TypeScript, PHP, React, Node.js, FastAPI, Laravel, PostgreSQL, MySQL, Redis, Docker, AWS, Terraform, GitHub Actions, Linux" />
 </p>
 
 **AI:** LLM agents and tool use · RAG and GraphRAG · LLM evaluation (judges, human panels, significance tests) · Ollama and local models · MCP · n8n
