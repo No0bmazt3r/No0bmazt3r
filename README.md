@@ -63,17 +63,18 @@ Payroll for Malaysian gig riders that turns uneven income into a steady weekly s
 <td width="50%" valign="top" align="center">
 
 <br/>
-<img src="assets/logos/lyceum.svg" width="72" alt="Lyceum logo" />
+<img src="assets/logos/seri-cloud.svg" width="72" alt="Seri Cloud logo" />
 
-### Lyceum
-<sub>🌍 Grand Finalist, HackAstone 2026, Amsterdam · private team repo</sub>
+### [Seri Cloud](https://github.com/No0bmazt3r/TEB3033-DPC-GROUP-ASSIGNMENT)
+<sub>Distributed & Parallel Computing team project · Oct–Nov 2026</sub>
 
-Agentic tool that turns live job postings into curriculum decisions for lecturers. I was the **main contributor (50 of 60 commits)** and built the self-hosted search layer, job-board watching and CI/CD.
+A three-tier photo-sharing PWA on AWS, co-developed with three teammates; I built and ran the deployment. It uses CloudFront, EC2, private RDS and S3 presigned uploads, all in Terraform, and GitHub Actions deploys through SSM with no SSH. Load-tested with k6: **0% errors at 50 concurrent users**.
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 
 </td>
 <td width="50%" valign="top" align="center">
