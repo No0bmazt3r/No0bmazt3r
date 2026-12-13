@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/No0bmazt3r/No0bmazt3r/main/assets/banner_dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/No0bmazt3r/No0bmazt3r/main/assets/banner_light.svg">
-    <img src="https://raw.githubusercontent.com/No0bmazt3r/No0bmazt3r/main/assets/banner_dark.svg" alt="Sharvin Kanesan, AI engineer: agentic systems, RAG and evaluation" width="850">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/No0bmazt3r/No0bmazt3r/main/assets/banner_dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/No0bmazt3r/No0bmazt3r/main/assets/banner_light.svg?v=2">
+    <img src="https://raw.githubusercontent.com/No0bmazt3r/No0bmazt3r/main/assets/banner_dark.svg?v=2" alt="Sharvin Kanesan, AI engineer: agentic systems, RAG and evaluation" width="850">
   </picture>
 
 <img src="https://img.shields.io/badge/🏆_Champion_+_People's_Choice-UTP_CodeFest_'26-F5B301?style=for-the-badge" alt="Champion and People's Choice, UTP CodeFest '26" />
